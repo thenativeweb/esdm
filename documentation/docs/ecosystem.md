@@ -31,3 +31,14 @@ The ESDM Visualizer renders a directory of `.esdm.yaml` files as an interactive 
 - **Run:** `docker run -p 3000:3000 -v .:/data impierce/esdm-visualizer` in the model directory, then open `http://localhost:3000`
 - **Source:** **[github.com/impierce/esdm-visualizer](https://github.com/impierce/esdm-visualizer)**
 - **Verified with ESDM:** 0.15.0
+
+### ESDM Scenario Sheets
+
+ESDM Scenario Sheets generates an offline review of Aggregate Scenarios, grouped by Feature. Each diagram shows the preceding Events in order, the Command and its Actor, and the expected Events or the Invariant that rejects the Command. An empty list of Events is shown separately from a rejection. The review omits payloads and includes SVG files and Mermaid diagrams in Markdown.
+
+- **Maintainer:** NexusFox88
+- **License:** Apache-2.0
+- **Reads:** core, given-when-then (Aggregate Features only)
+- **Run:** With Go 1.27.1 or later, run `go install github.com/NexusFox88/esdm-isotopo@v0.2.1`. In the model directory, run `esdm-isotopo -review -out review` with a new output directory, then open `review/index.html`.
+- **Source:** **[github.com/NexusFox88/esdm-isotopo](https://github.com/NexusFox88/esdm-isotopo)**
+- **Verified with ESDM:** 0.15.0
