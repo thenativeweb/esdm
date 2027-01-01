@@ -39,6 +39,6 @@ ESDM Scenario Sheets generates an offline review of Aggregate Scenarios, grouped
 - **Maintainer:** NexusFox88
 - **License:** Apache-2.0
 - **Reads:** core, given-when-then (Aggregate Features only)
-- **Run:** With Go 1.27.1 or later, run `go install github.com/NexusFox88/esdm-isotopo@v0.2.0`. In the model directory, run `esdm-isotopo -review -out review` with a new output directory, then open `review/index.html`.
+- **Run:** With Go 1.27.1 or later, run `go install github.com/NexusFox88/esdm-isotopo@v0.2.1`. In the model directory, run `esdm-isotopo -review -out review` with a new output directory, then open `review/index.html`.
 - **Source:** **[github.com/NexusFox88/esdm-isotopo](https://github.com/NexusFox88/esdm-isotopo)**
 - **Verified with ESDM:** 0.15.0
