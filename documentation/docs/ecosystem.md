@@ -34,11 +34,11 @@ The ESDM Visualizer renders a directory of `.esdm.yaml` files as an interactive 
 
 ### ESDM Scenario Sheets
 
-ESDM Scenario Sheets turns an Aggregate Scenario into a static SVG for a review. It shows the preceding Events in order, the Command and its Actor, and the expected outcome. An empty list of Events and a rejection by an Invariant produce different diagrams. The tool omits payloads and writes a second, narrow layout for small screens. Each layout comes with an editable iso-topology project.
+ESDM Scenario Sheets generates an offline review of Aggregate Scenarios, grouped by Feature. Each diagram shows the preceding Events in order, the Command and its Actor, and the expected Events or the Invariant that rejects the Command. An empty list of Events is shown separately from a rejection. The review omits payloads and includes SVG files and Mermaid diagrams in Markdown.
 
 - **Maintainer:** NexusFox88
 - **License:** Apache-2.0
 - **Reads:** core, given-when-then (Aggregate Features only)
-- **Run:** With Go 1.27.1 or later, run `go install github.com/NexusFox88/esdm-isotopo@v0.1.0`. In the model directory, run `esdm-isotopo -list`, then `esdm-isotopo -scenario <id> -out review` with an ID from the list and a new output directory.
+- **Run:** With Go 1.27.1 or later, run `go install github.com/NexusFox88/esdm-isotopo@v0.2.0`. In the model directory, run `esdm-isotopo -review -out review` with a new output directory, then open `review/index.html`.
 - **Source:** **[github.com/NexusFox88/esdm-isotopo](https://github.com/NexusFox88/esdm-isotopo)**
 - **Verified with ESDM:** 0.15.0
